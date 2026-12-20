@@ -1,6 +1,6 @@
 ## Sajad
 
-I write Python backends and Rust for Android.
+I build AI systems for working with documents. I write the ingestion workers, retrieval code, and APIs that return answers with citations.
 
 ### Selected work
 
