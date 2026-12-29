@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="28" viewBox="0 0 216 28">
+  <style>
+    text { font: 14px monospace; fill: #656d76; }
+    @media (prefers-color-scheme: dark) { text { fill: #9da7b1; } }
+    @media (prefers-reduced-motion: no-preference) {
+      #wave { animation: drift 22s linear infinite; }
+      @keyframes drift { from { transform: translateX(-72px); } to { transform: translateX(0); } }
+    }
+    #still:target #wave { animation: none; }
+  </style>
+  <linearGradient id="fade">
+    <stop stop-color="white" stop-opacity="0"/>
+    <stop offset=".15" stop-color="white"/>
+    <stop offset=".85" stop-color="white"/>
+    <stop offset="1" stop-color="white" stop-opacity="0"/>
+  </linearGradient>
+  <mask id="edges"><rect width="216" height="28" fill="url(#fade)"/></mask>
+  <g id="still" mask="url(#edges)">
+    <g id="wave">
+      <text id="cycle" y="19" textLength="72" lengthAdjust="spacingAndGlyphs">⣀⡠⠔⠊⠉⠑⠢⢄</text>
+      <use href="#cycle" x="72"/>
+      <use href="#cycle" x="144"/>
+      <use href="#cycle" x="216"/>
+    </g>
+  </g>
+</svg>
